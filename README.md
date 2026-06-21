@@ -1,4 +1,4 @@
-# Garden of Scruse
+# My Garden
 
 A customized flavor of [The Workspace](https://github.com/ashleyscruse/the-workspace), with the folders renamed to a metaphor I like better. Same structure. Same rules. Different names.
 

@@ -1,4 +1,4 @@
-# Garden of Scruse Guide
+# My Garden Guide
 
 You forked the garden. Now what.
 
@@ -35,7 +35,7 @@ Everything you care about lives in one place. Your notes. Your projects. The bus
 ### Claude Code
 
 ```bash
-cd path/to/garden-of-scruse
+cd path/to/my-garden
 claude
 ```
 
